@@ -1,10 +1,11 @@
 import { createApp } from 'vue'
 import { createPinia } from 'pinia'
+import '@/global.css'
 
-import App from './App.vue'
 import router from './router'
+import Stocks from './modules/stocks/pages/Stocks.vue'
 
-const app = createApp(App)
+const app = createApp(Stocks)
 
 app.use(createPinia())
 app.use(router)

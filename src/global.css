@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary */
+  --color-primary: oklch(60% 0.19 280);
+  --color-primary-light: oklch(70% 0.15 280);
+  --color-primary-dark: oklch(50% 0.22 280);
+
+  /* Semantic colors */
+  --color-success: oklch(70% 0.18 145);
+  --color-danger: oklch(65% 0.22 25);
+  --color-warning: oklch(70% 0.15 90);
+  --color-info: oklch(65% 0.15 245);
+
+  /* UI neutrals */
+  --color-divider: oklch(90% 0.01 280);
+  --color-border: oklch(85% 0.02 280);
+  --color-surface: oklch(100% 0 0);
+  --color-background: oklch(95% 0.005 264);
+  --color-text-primary: oklch(25% 0.01 264);
+  --color-text-secondary: oklch(50% 0.02 264);
+
+  /* Typography */
+  --font-family-sans: "Inter", sans-serif;
+
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 500 600 700;
+  font-display: swap;
+  src: url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+}
