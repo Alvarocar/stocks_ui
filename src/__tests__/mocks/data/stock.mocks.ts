@@ -1,0 +1,222 @@
+export const STOCKS_MOCKS = [
+  {
+			"id": 171,
+			"symbol": "RMTI",
+			"companyName": "Rockwell Medical",
+			"action": "target lowered by",
+			"targetFrom": 3,
+			"targetTo": 2.5,
+			"ratingFrom": "Buy",
+			"ratingTo": "Buy",
+			"time": "2025-11-13T19:30:06.716891-05:00"
+		},
+		{
+			"id": 172,
+			"symbol": "AKBA",
+			"companyName": "Akebia Therapeutics",
+			"action": "target lowered by",
+			"targetFrom": 8,
+			"targetTo": 6,
+			"ratingFrom": "Buy",
+			"ratingTo": "Buy",
+			"time": "2025-10-30T19:30:06.578228-05:00"
+		},
+		{
+			"id": 173,
+			"symbol": "CECO",
+			"companyName": "CECO Environmental",
+			"action": "target raised by",
+			"targetFrom": 52,
+			"targetTo": 57,
+			"ratingFrom": "Buy",
+			"ratingTo": "Buy",
+			"time": "2025-10-29T19:30:05.857828-05:00"
+		},
+		{
+			"id": 174,
+			"symbol": "BLND",
+			"companyName": "Blend Labs",
+			"action": "target lowered by",
+			"targetFrom": 3.5,
+			"targetTo": 3,
+			"ratingFrom": "Neutral",
+			"ratingTo": "Neutral",
+			"time": "2025-11-10T19:30:06.403732-05:00"
+		},
+		{
+			"id": 175,
+			"symbol": "VYGR",
+			"companyName": "Voyager Therapeutics",
+			"action": "target lowered by",
+			"targetFrom": 30,
+			"targetTo": 25,
+			"ratingFrom": "Buy",
+			"ratingTo": "Buy",
+			"time": "2025-11-12T19:30:06.391981-05:00"
+		},
+		{
+			"id": 176,
+			"symbol": "BCBP",
+			"companyName": "BCB Bancorp, Inc. (NJ)",
+			"action": "target lowered by",
+			"targetFrom": 9.5,
+			"targetTo": 9,
+			"ratingFrom": "Market Perform",
+			"ratingTo": "Market Perform",
+			"time": "2025-10-28T19:30:05.463937-05:00"
+		},
+		{
+			"id": 177,
+			"symbol": "DEFT",
+			"companyName": "DeFi Technologies",
+			"action": "target lowered by",
+			"targetFrom": 8,
+			"targetTo": 3,
+			"ratingFrom": "Buy",
+			"ratingTo": "Buy",
+			"time": "2025-11-21T19:30:05.344867-05:00"
+		},
+		{
+			"id": 178,
+			"symbol": "LAMR",
+			"companyName": "Lamar Advertising",
+			"action": "target raised by",
+			"targetFrom": 135,
+			"targetTo": 145,
+			"ratingFrom": "Buy",
+			"ratingTo": "Buy",
+			"time": "2025-11-13T19:30:07.059515-05:00"
+		},
+		{
+			"id": 179,
+			"symbol": "AMP",
+			"companyName": "Ameriprise Financial",
+			"action": "target lowered by",
+			"targetFrom": 568,
+			"targetTo": 554,
+			"ratingFrom": "Buy",
+			"ratingTo": "Buy",
+			"time": "2025-11-13T19:30:06.912224-05:00"
+		},
+		{
+			"id": 180,
+			"symbol": "MLSS",
+			"companyName": "Milestone Scientific",
+			"action": "target lowered by",
+			"targetFrom": 1.25,
+			"targetTo": 1,
+			"ratingFrom": "Speculative Buy",
+			"ratingTo": "Speculative Buy",
+			"time": "2025-11-20T19:30:05.638628-05:00"
+		},
+		{
+			"id": 181,
+			"symbol": "MODG",
+			"companyName": "Topgolf Callaway Brands",
+			"action": "target raised by",
+			"targetFrom": 9,
+			"targetTo": 10,
+			"ratingFrom": "Neutral",
+			"ratingTo": "Neutral",
+			"time": "2025-11-12T19:30:05.872081-05:00"
+		},
+		{
+			"id": 182,
+			"symbol": "ETR",
+			"companyName": "Entergy",
+			"action": "target raised by",
+			"targetFrom": 91,
+			"targetTo": 106,
+			"ratingFrom": "Neutral",
+			"ratingTo": "Neutral",
+			"time": "2025-11-18T19:30:05.412478-05:00"
+		},
+		{
+			"id": 183,
+			"symbol": "ZBIO",
+			"companyName": "Zenas BioPharma",
+			"action": "target raised by",
+			"targetFrom": 34,
+			"targetTo": 37,
+			"ratingFrom": "Overweight",
+			"ratingTo": "Overweight",
+			"time": "2025-11-13T19:30:06.540628-05:00"
+		},
+		{
+			"id": 184,
+			"symbol": "BCSF",
+			"companyName": "Bain Capital Specialty Finance",
+			"action": "target lowered by",
+			"targetFrom": 17,
+			"targetTo": 16,
+			"ratingFrom": "Market Perform",
+			"ratingTo": "Market Perform",
+			"time": "2025-11-13T19:30:06.827833-05:00"
+		},
+		{
+			"id": 185,
+			"symbol": "JBIO",
+			"companyName": "Jade Biosciences",
+			"action": "target raised by",
+			"targetFrom": 14,
+			"targetTo": 17,
+			"ratingFrom": "Buy",
+			"ratingTo": "Buy",
+			"time": "2025-11-18T19:30:05.205007-05:00"
+		},
+		{
+			"id": 186,
+			"symbol": "ABBV",
+			"companyName": "AbbVie",
+			"action": "target raised by",
+			"targetFrom": 195,
+			"targetTo": 220,
+			"ratingFrom": "Neutral",
+			"ratingTo": "Neutral",
+			"time": "2025-11-09T19:30:09.413474-05:00"
+		},
+		{
+			"id": 187,
+			"symbol": "PFG",
+			"companyName": "Principal Financial Group",
+			"action": "target raised by",
+			"targetFrom": 90,
+			"targetTo": 91,
+			"ratingFrom": "Market Perform",
+			"ratingTo": "Market Perform",
+			"time": "2025-10-30T19:30:06.331593-05:00"
+		},
+		{
+			"id": 188,
+			"symbol": "LAZ",
+			"companyName": "Lazard",
+			"action": "target lowered by",
+			"targetFrom": 60,
+			"targetTo": 58,
+			"ratingFrom": "Outperform",
+			"ratingTo": "Outperform",
+			"time": "2025-10-24T19:30:05.533912-05:00"
+		},
+		{
+			"id": 189,
+			"symbol": "TRIP",
+			"companyName": "TripAdvisor",
+			"action": "target lowered by",
+			"targetFrom": 21,
+			"targetTo": 18,
+			"ratingFrom": "Neutral",
+			"ratingTo": "Neutral",
+			"time": "2025-11-10T19:30:06.457785-05:00"
+		},
+		{
+			"id": 190,
+			"symbol": "NRDS",
+			"companyName": "NerdWallet",
+			"action": "target raised by",
+			"targetFrom": 12,
+			"targetTo": 14,
+			"ratingFrom": "Equal Weight",
+			"ratingTo": "Equal Weight",
+			"time": "2025-11-10T19:30:06.804334-05:00"
+		}
+]

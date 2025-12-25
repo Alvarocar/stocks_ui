@@ -16,6 +16,7 @@
   --color-divider: oklch(90% 0.01 280);
   --color-border: oklch(85% 0.02 280);
   --color-surface: oklch(100% 0 0);
+  --color-surface-alt: oklch(96% 0.03 280);
   --color-background: oklch(95% 0.005 264);
   --color-text-primary: oklch(25% 0.01 264);
   --color-text-secondary: oklch(50% 0.02 264);

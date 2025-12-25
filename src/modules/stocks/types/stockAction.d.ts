@@ -1,0 +1,7 @@
+export type TStockAction = 'downgraded by' 
+| 'initiated by' 
+| 'target set by' 
+| 'upgraded by' 
+| 'target raised by' 
+| 'reiterated by' 
+| 'target lowered by'
