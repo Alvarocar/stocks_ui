@@ -15,7 +15,7 @@ import Input from '@/modules/shared/components/form/Input.vue';
     </div>
     <div class="flex flex-col items-start">
       <label for="search-by-action" class="text-text-secondary">Buscar por Recomendación</label>
-      <select id="search-by-action" class="bg-surface-alt focus-visible:bg-surface-alt border-b-1 rounded-t-md focus-visible:outline-0 p-2 rounded">
+      <select id="search-by-action" class="bg-surface-alt focus-visible:bg-surface-alt border-b rounded-t-md focus-visible:outline-0 p-2 rounded">
         <option>Comprar</option>
         <option>Vender</option>
         <option>Mantener</option>

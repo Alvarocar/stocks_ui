@@ -10,7 +10,7 @@ import type { InputHTMLAttributes } from 'vue';
 
 <template>
   <input 
-    class="border-b-1 rounded-t-md focus-visible:outline-0 p-2 rounded"
+    class="border-b rounded-t-md focus-visible:outline-0 p-2 rounded"
     :class="variant === 'primary' ? 'border-border' : 'border-text-secondary'"
     v-model="model"
 />
