@@ -25,9 +25,9 @@ export interface IStockParams {
   search: string
   company: string
   symbol: string
-  action: TStockAction
-  rating_from: TStockRating
-  rating_to: TStockRating
+  action: TStockAction | ""
+  rating_from: TStockRating | ""
+  rating_to: TStockRating | ""
   cursor?: number // last record ID
   limit: number
 }

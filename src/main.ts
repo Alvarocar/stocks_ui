@@ -4,9 +4,9 @@ import { PiniaColada } from '@pinia/colada'
 import '@/global.css'
 
 import router from './router'
-import Stocks from './modules/stocks/pages/Stocks.vue'
+import App from './App.vue'
 
-const app = createApp(Stocks)
+const app = createApp(App)
 
 app.use(createPinia())
 app.use(PiniaColada)
