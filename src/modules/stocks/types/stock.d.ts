@@ -28,6 +28,7 @@ export interface IStockParams {
   symbol: string
   action: TStockAction | ""
   rating_to: TStockRating | ""
+  cursor: number
 }
 
 export interface IStockFilterText {

@@ -68,25 +68,25 @@ function handleReset() {
 </script>
 
 <template>
-  <form @submit.prevent="handleSubmit" @reset.prevent="handleReset">
+  <form class="flex mx-auto flex-col gap-4 w-9/10" @submit.prevent="handleSubmit" @reset.prevent="handleReset">
     <div class="flex flex-col items-start">
       <label for="search-by-symbol" class="text-text-secondary">Buscar por Ticket</label>
-      <Input v-model="formState.symbol" id="search-by-symbol" class="bg-surface-alt focus-visible:bg-surface-alt" />
+      <Input v-model="formState.symbol" id="search-by-symbol" class="bg-surface-alt w-full focus-visible:bg-surface-alt" />
     </div>
     <div class="flex flex-col items-start">
       <label for="search-by-company" class="text-text-secondary">Buscar por Compañía</label>
-      <Input v-model="formState.company" id="search-by-company" class="bg-surface-alt focus-visible:bg-surface-alt" />
+      <Input v-model="formState.company" id="search-by-company" class="bg-surface-alt w-full focus-visible:bg-surface-alt" />
     </div>
       <div class="flex flex-col items-start">
         <label for="search-by-action" class="text-text-secondary">Buscar por Cambio de valor</label>
-        <select v-model="formState.action" id="search-by-action" class="bg-surface-alt focus-visible:bg-surface-alt border-b rounded-t-md focus-visible:outline-0 p-2 rounded">
+        <select v-model="formState.action" id="search-by-action" class="bg-surface-alt w-full focus-visible:bg-surface-alt border-b rounded-t-md focus-visible:outline-0 p-2 rounded">
           <option value="" selected disabled hidden>Cambio de Valor</option>
           <option v-for="action in actions" :key="action" :value="action">{{ action }}</option>
         </select>
       </div>
     <div class="flex flex-col items-start">
       <label for="search-by-rating" class="text-text-secondary">Buscar por Recomendación</label>
-      <select v-model="formState.rating" id="search-by-rating" class="bg-surface-alt focus-visible:bg-surface-alt border-b rounded-t-md focus-visible:outline-0 p-2 rounded">
+      <select v-model="formState.rating" id="search-by-rating" class="bg-surface-alt w-full focus-visible:bg-surface-alt border-b rounded-t-md focus-visible:outline-0 p-2 rounded">
         <option value="" selected disabled hidden>Recomendación</option>
         <option v-for="rating in ratings" :key="rating" :value="rating">{{ rating }}</option>
       </select>
