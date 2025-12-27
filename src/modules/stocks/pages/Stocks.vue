@@ -47,7 +47,7 @@ watch(
 </script>
 
 <template>
-  <Header placeholder-search="Busca una acción"></Header>
+  <Header></Header>
   <StockBanner />
   <article class="py-8">
     <Title :level="2" class="ml-5">Acciones populares</Title>
