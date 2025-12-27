@@ -1,3 +1,4 @@
+import type { o } from "vue-router/dist/router-CWoNjPRp.mjs"
 import type { TStockAction } from "./stockAction"
 import type { TStockRating } from "./stockRaing"
 
@@ -26,8 +27,24 @@ export interface IStockParams {
   company: string
   symbol: string
   action: TStockAction | ""
-  rating_from: TStockRating | ""
   rating_to: TStockRating | ""
-  cursor?: number // last record ID
-  limit: number
+}
+
+export interface IStockFilterText {
+  field: string
+  type: 'text'
+}
+
+export interface TStockFilterList<Option = string>
+{
+  field: string
+  type: 'list',
+  options: Option[]
+}
+
+export interface IStockFiltersResponse {
+  symbol: IStockFilterText
+  company: IStockFilterText
+  actions: TStockFilterList<TStockAction>
+  ratings: TStockFilterList<TStockRating>
 }

@@ -1,4 +1,4 @@
-import type { IStockParams, IStockResponse } from "@/modules/stocks/types/stock";
+import type { IStockFiltersResponse, IStockParams, IStockResponse } from "@/modules/stocks/types/stock";
 
 class StocksRepository {
   private host: string;
@@ -20,6 +20,10 @@ class StocksRepository {
     return fetch(query.toString()).then((res) => res.json() );
   }
 
+  getFilters(): Promise<IStockFiltersResponse> {
+    const query = new URL(`${this.host}/v1/stocks/filters`);
+    return fetch(query.toString()).then((res) => res.json() );
+  }
 }
 
 export const StocksRepositoryInstance = new StocksRepository("http://localhost:8080");

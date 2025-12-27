@@ -4,9 +4,10 @@ import { useRoute, useRouter, type LocationQuery } from "vue-router"
 import { useStocksStore } from "../store/stocks.store"
 
 const filtersKeys = [
-  "search",
   "company",
   "symbol",
+  "action",
+  "rating_to",
   "limit"
 ] as (keyof IStockParams)[]
 
