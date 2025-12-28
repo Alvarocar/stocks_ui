@@ -62,6 +62,11 @@ watch(
       <template v-if="!isPending">
         <StockTable @load-more="handleLoadMore" :stocks="store.stocks" :more-data="state.data?.has_more" />
       </template>
+      <template v-else>
+        <div role="status" class="animate-pulse flex flex-col gap-4">
+          <div v-for="value in 10" :key="value" class="h-8 rounded-sm bg-gray-300 w-full px-4"></div>
+        </div>
+      </template>
     </section>
   </main>
   <Footer></Footer>

@@ -30,13 +30,15 @@ export const useStockFilters = () => {
   })
 
   function setFilters(query: Partial<IStockParams>) {
+    const currentQuery = Object.fromEntries(Object.entries(route.query).filter(([key]) => !filtersKeys.includes(key as keyof IStockParams)));
     router.push({
       query: {
-        ...route.query,
+        ...currentQuery,
         ...query,
         cursor: undefined,
       }
     })
+    replace([]);
   }
 
   function clearFilters() {
