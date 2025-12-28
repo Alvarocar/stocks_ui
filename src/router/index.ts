@@ -6,6 +6,11 @@ const router = createRouter({
     path: '/',
     name: 'stocks',
     component: () => import('@/modules/stocks/pages/Stocks.vue'),
+  },
+  {
+    path: '/:ticker',
+    name: 'stock-detail',
+    component: () => import('@/modules/stocks/pages/StockDetail.vue'),
   }],
 })
 

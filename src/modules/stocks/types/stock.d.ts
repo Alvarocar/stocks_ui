@@ -1,6 +1,6 @@
 import type { o } from "vue-router/dist/router-CWoNjPRp.mjs"
 import type { TStockAction } from "./stockAction"
-import type { TStockRating } from "./stockRaing"
+import type { TStockRating } from "./stockRating"
 
 
 export interface IStock {

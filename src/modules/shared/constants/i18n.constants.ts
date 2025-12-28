@@ -1,0 +1,31 @@
+export const stockActionES: Record<string, string> = {
+  'downgraded by': 'Rebajado',
+  'initiated by': 'Cobertura iniciada',
+  'target set by': 'Precio objetivo establecido',
+  'upgraded by': 'Mejorado',
+  'target raised by': 'Precio objetivo aumentado',
+  'reiterated by': 'Reiterado',
+  'target lowered by': 'Precio objetivo reducido',
+};
+
+export const stockRatingES: Record<string, string> = {
+  'Positive': 'Positivo',
+  'Outperformer': 'Mejor desempeño',
+  'Sector Perform': 'Desempeño sectorial',
+  'Hold': 'Mantener',
+  'Speculative Buy': 'Compra especulativa',
+  'Overweight': 'Sobreponderar',
+  'Cautious': 'Cauteloso',
+  'Sell': 'Vender',
+  'Market Outperform': 'Supera al mercado',
+  'Underperform': 'Bajo desempeño',
+  'Outperform': 'Supera expectativas',
+  'Market Perform': 'Desempeño de mercado',
+  'In-Line': 'En línea',
+  'Sector Outperform': 'Supera al sector',
+  'Buy': 'Comprar',
+  'Equal Weight': 'Peso igual',
+  'Strong-Buy': 'Compra fuerte',
+  'Underweight': 'Infraponderar',
+  'Neutral': 'Neutral',
+};
