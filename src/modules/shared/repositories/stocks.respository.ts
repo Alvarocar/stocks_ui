@@ -29,6 +29,11 @@ class StocksRepository {
     const query = new URL(`${this.host}/v1/stocks/${ticker}`);
     return fetch(query.toString()).then((res) => res.json() );
   }
+
+  getRecommendations(): Promise<IStock[]> {
+    const query = new URL(`${this.host}/v1/stocks/recommendations`);
+    return fetch(query.toString()).then((res) => res.json() );
+  }
 }
 
 export const StocksRepositoryInstance = new StocksRepository("http://localhost:8080");
